@@ -240,3 +240,5 @@ CREATE TABLE payment_webhook_event (
   KEY ix_pwe_payment (payment_id),
   CONSTRAINT fk_pwe_payment FOREIGN KEY (payment_id) REFERENCES payment (payment_id)
 ) ENGINE=InnoDB;
+
+
